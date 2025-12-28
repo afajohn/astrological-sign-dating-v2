@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Astrological Sign Dating",
+    "slug": "astrological-sign-dating",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.astrodating.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.astrodating.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app needs access to your photos to set your profile picture."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9c88c6fe-d5fe-43f6-a7a4-f41608b18b74"
+      },
+      "publicSupabaseUrl": "https://uxmaccmxrybksjvmjuan.supabase.co",
+      "publicSupabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InV4bWFjY214cnlia3Nqdm1qdWFuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjExMTI1MTAsImV4cCI6MjA3NjY4ODUxMH0.GXtOxxfhDgb-3Jt6zr5N3ddefYMctrKPN2QlZWcQeoI"
+    },
+    "owner": "itsjohnranel"
+  }
+}
